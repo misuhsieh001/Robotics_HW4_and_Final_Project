@@ -1,0 +1,28 @@
+[0.748s] Invoking command in '/home/robot/workspace2/team11_ws/src/send_script': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/robot/workspace2/team11_ws/build/send_script/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/robot/workspace2/team11_ws/install/send_script/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/send_script build --build-base /home/robot/workspace2/team11_ws/build/send_script/build install --record /home/robot/workspace2/team11_ws/build/send_script/install.log --single-version-externally-managed install_data
+[1.005s] running egg_info
+[1.026s] writing ../../build/send_script/send_script.egg-info/PKG-INFO
+[1.026s] writing dependency_links to ../../build/send_script/send_script.egg-info/dependency_links.txt
+[1.026s] writing entry points to ../../build/send_script/send_script.egg-info/entry_points.txt
+[1.026s] writing requirements to ../../build/send_script/send_script.egg-info/requires.txt
+[1.027s] writing top-level names to ../../build/send_script/send_script.egg-info/top_level.txt
+[1.068s] reading manifest file '../../build/send_script/send_script.egg-info/SOURCES.txt'
+[1.069s] writing manifest file '../../build/send_script/send_script.egg-info/SOURCES.txt'
+[1.069s] running build
+[1.069s] running build_py
+[1.069s] copying send_script/cube_stacker_logic.py -> /home/robot/workspace2/team11_ws/build/send_script/build/lib/send_script
+[1.069s] running install
+[1.075s] running install_lib
+[1.096s] copying /home/robot/workspace2/team11_ws/build/send_script/build/lib/send_script/cube_stacker_logic.py -> /home/robot/workspace2/team11_ws/install/send_script/lib/python3.12/site-packages/send_script
+[1.096s] byte-compiling /home/robot/workspace2/team11_ws/install/send_script/lib/python3.12/site-packages/send_script/cube_stacker_logic.py to cube_stacker_logic.cpython-312.pyc
+[1.101s] running install_data
+[1.101s] running install_egg_info
+[1.123s] removing '/home/robot/workspace2/team11_ws/install/send_script/lib/python3.12/site-packages/send_script-0.0.0-py3.12.egg-info' (and everything under it)
+[1.123s] Copying ../../build/send_script/send_script.egg-info to /home/robot/workspace2/team11_ws/install/send_script/lib/python3.12/site-packages/send_script-0.0.0-py3.12.egg-info
+[1.124s] running install_scripts
+[1.254s] Installing calibration_process script to /home/robot/workspace2/team11_ws/install/send_script/lib/send_script
+[1.254s] Installing cube_stacker_logic script to /home/robot/workspace2/team11_ws/install/send_script/lib/send_script
+[1.254s] Installing image_sub script to /home/robot/workspace2/team11_ws/install/send_script/lib/send_script
+[1.254s] Installing send_script script to /home/robot/workspace2/team11_ws/install/send_script/lib/send_script
+[1.254s] Installing tm5_calibration_capture script to /home/robot/workspace2/team11_ws/install/send_script/lib/send_script
+[1.254s] writing list of installed files to '/home/robot/workspace2/team11_ws/build/send_script/install.log'
+[1.274s] Invoked command in '/home/robot/workspace2/team11_ws/src/send_script' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/robot/workspace2/team11_ws/build/send_script/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/robot/workspace2/team11_ws/install/send_script/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/send_script build --build-base /home/robot/workspace2/team11_ws/build/send_script/build install --record /home/robot/workspace2/team11_ws/build/send_script/install.log --single-version-externally-managed install_data

@@ -1,0 +1,6 @@
+[console_scripts]
+calibration_process = send_script.calibration_process:main
+cube_stacker_logic = send_script.cube_stacker_logic:main
+image_sub = send_script.image_sub:main
+send_script = send_script.send_script:main
+tm5_calibration_capture = send_script.tm5_calibration_capture:main

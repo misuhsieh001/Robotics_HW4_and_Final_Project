@@ -1,0 +1,5 @@
+  File "/home/robot/workspace2/team11_ws/install/send_script/lib/python3.12/site-packages/send_script/cube_stacker_logic.py", line 481
+    logger.info(f'  → Target position: X={X:.2f}, Y={Y:.2f}, Z={(Z:.2f)+20.0} mm (arm flange)')
+                                                                ^
+SyntaxError: f-string: expecting a valid expression after '{'
+

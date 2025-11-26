@@ -1,0 +1,44 @@
+running egg_info
+creating ../../build/vlogger_system/vlogger_system.egg-info
+writing ../../build/vlogger_system/vlogger_system.egg-info/PKG-INFO
+writing dependency_links to ../../build/vlogger_system/vlogger_system.egg-info/dependency_links.txt
+writing entry points to ../../build/vlogger_system/vlogger_system.egg-info/entry_points.txt
+writing requirements to ../../build/vlogger_system/vlogger_system.egg-info/requires.txt
+writing top-level names to ../../build/vlogger_system/vlogger_system.egg-info/top_level.txt
+writing manifest file '../../build/vlogger_system/vlogger_system.egg-info/SOURCES.txt'
+reading manifest file '../../build/vlogger_system/vlogger_system.egg-info/SOURCES.txt'
+writing manifest file '../../build/vlogger_system/vlogger_system.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/robot/workspace2/team11_ws/build/vlogger_system/build
+creating /home/robot/workspace2/team11_ws/build/vlogger_system/build/lib
+creating /home/robot/workspace2/team11_ws/build/vlogger_system/build/lib/vlogger_system
+copying vlogger_system/vlogger_control.py -> /home/robot/workspace2/team11_ws/build/vlogger_system/build/lib/vlogger_system
+copying vlogger_system/test_camera.py -> /home/robot/workspace2/team11_ws/build/vlogger_system/build/lib/vlogger_system
+copying vlogger_system/__init__.py -> /home/robot/workspace2/team11_ws/build/vlogger_system/build/lib/vlogger_system
+copying vlogger_system/test_movement.py -> /home/robot/workspace2/team11_ws/build/vlogger_system/build/lib/vlogger_system
+running install
+running install_lib
+creating /home/robot/workspace2/team11_ws/install/vlogger_system/lib/python3.12/site-packages/vlogger_system
+copying /home/robot/workspace2/team11_ws/build/vlogger_system/build/lib/vlogger_system/vlogger_control.py -> /home/robot/workspace2/team11_ws/install/vlogger_system/lib/python3.12/site-packages/vlogger_system
+copying /home/robot/workspace2/team11_ws/build/vlogger_system/build/lib/vlogger_system/test_camera.py -> /home/robot/workspace2/team11_ws/install/vlogger_system/lib/python3.12/site-packages/vlogger_system
+copying /home/robot/workspace2/team11_ws/build/vlogger_system/build/lib/vlogger_system/__init__.py -> /home/robot/workspace2/team11_ws/install/vlogger_system/lib/python3.12/site-packages/vlogger_system
+copying /home/robot/workspace2/team11_ws/build/vlogger_system/build/lib/vlogger_system/test_movement.py -> /home/robot/workspace2/team11_ws/install/vlogger_system/lib/python3.12/site-packages/vlogger_system
+byte-compiling /home/robot/workspace2/team11_ws/install/vlogger_system/lib/python3.12/site-packages/vlogger_system/vlogger_control.py to vlogger_control.cpython-312.pyc
+byte-compiling /home/robot/workspace2/team11_ws/install/vlogger_system/lib/python3.12/site-packages/vlogger_system/test_camera.py to test_camera.cpython-312.pyc
+byte-compiling /home/robot/workspace2/team11_ws/install/vlogger_system/lib/python3.12/site-packages/vlogger_system/__init__.py to __init__.cpython-312.pyc
+byte-compiling /home/robot/workspace2/team11_ws/install/vlogger_system/lib/python3.12/site-packages/vlogger_system/test_movement.py to test_movement.cpython-312.pyc
+running install_data
+creating /home/robot/workspace2/team11_ws/install/vlogger_system/share/ament_index
+creating /home/robot/workspace2/team11_ws/install/vlogger_system/share/ament_index/resource_index
+creating /home/robot/workspace2/team11_ws/install/vlogger_system/share/ament_index/resource_index/packages
+copying resource/vlogger_system -> /home/robot/workspace2/team11_ws/install/vlogger_system/share/ament_index/resource_index/packages
+copying package.xml -> /home/robot/workspace2/team11_ws/install/vlogger_system/share/vlogger_system
+copying config.yaml -> /home/robot/workspace2/team11_ws/install/vlogger_system/share/vlogger_system
+running install_egg_info
+Copying ../../build/vlogger_system/vlogger_system.egg-info to /home/robot/workspace2/team11_ws/install/vlogger_system/lib/python3.12/site-packages/vlogger_system-1.0.0-py3.12.egg-info
+running install_scripts
+Installing test_camera script to /home/robot/workspace2/team11_ws/install/vlogger_system/lib/vlogger_system
+Installing test_movement script to /home/robot/workspace2/team11_ws/install/vlogger_system/lib/vlogger_system
+Installing vlogger_control script to /home/robot/workspace2/team11_ws/install/vlogger_system/lib/vlogger_system
+writing list of installed files to '/home/robot/workspace2/team11_ws/build/vlogger_system/install.log'

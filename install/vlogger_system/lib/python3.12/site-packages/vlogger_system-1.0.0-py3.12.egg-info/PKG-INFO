@@ -1,0 +1,8 @@
+Metadata-Version: 2.1
+Name: vlogger-system
+Version: 1.0.0
+Summary: TM5-900 Indoor Vlogger System - Automated vlogging with face tracking and gesture control
+Maintainer: robot
+Maintainer-email: vincent19980702@gmail.com
+License: Apache-2.0
+Provides-Extra: test

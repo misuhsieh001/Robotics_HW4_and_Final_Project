@@ -1,0 +1,46 @@
+[0.781s] Invoking command in '/home/robot/workspace2/team11_ws/src/vlogger_system': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/robot/workspace2/team11_ws/build/vlogger_system/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/robot/workspace2/team11_ws/install/vlogger_system/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/vlogger_system build --build-base /home/robot/workspace2/team11_ws/build/vlogger_system/build install --record /home/robot/workspace2/team11_ws/build/vlogger_system/install.log --single-version-externally-managed install_data
+[1.047s] running egg_info
+[1.047s] creating ../../build/vlogger_system/vlogger_system.egg-info
+[1.068s] writing ../../build/vlogger_system/vlogger_system.egg-info/PKG-INFO
+[1.068s] writing dependency_links to ../../build/vlogger_system/vlogger_system.egg-info/dependency_links.txt
+[1.068s] writing entry points to ../../build/vlogger_system/vlogger_system.egg-info/entry_points.txt
+[1.068s] writing requirements to ../../build/vlogger_system/vlogger_system.egg-info/requires.txt
+[1.068s] writing top-level names to ../../build/vlogger_system/vlogger_system.egg-info/top_level.txt
+[1.068s] writing manifest file '../../build/vlogger_system/vlogger_system.egg-info/SOURCES.txt'
+[1.112s] reading manifest file '../../build/vlogger_system/vlogger_system.egg-info/SOURCES.txt'
+[1.113s] writing manifest file '../../build/vlogger_system/vlogger_system.egg-info/SOURCES.txt'
+[1.113s] running build
+[1.113s] running build_py
+[1.113s] creating /home/robot/workspace2/team11_ws/build/vlogger_system/build
+[1.113s] creating /home/robot/workspace2/team11_ws/build/vlogger_system/build/lib
+[1.113s] creating /home/robot/workspace2/team11_ws/build/vlogger_system/build/lib/vlogger_system
+[1.113s] copying vlogger_system/vlogger_control.py -> /home/robot/workspace2/team11_ws/build/vlogger_system/build/lib/vlogger_system
+[1.113s] copying vlogger_system/test_camera.py -> /home/robot/workspace2/team11_ws/build/vlogger_system/build/lib/vlogger_system
+[1.113s] copying vlogger_system/__init__.py -> /home/robot/workspace2/team11_ws/build/vlogger_system/build/lib/vlogger_system
+[1.113s] copying vlogger_system/test_movement.py -> /home/robot/workspace2/team11_ws/build/vlogger_system/build/lib/vlogger_system
+[1.114s] running install
+[1.119s] running install_lib
+[1.140s] creating /home/robot/workspace2/team11_ws/install/vlogger_system/lib/python3.12/site-packages/vlogger_system
+[1.140s] copying /home/robot/workspace2/team11_ws/build/vlogger_system/build/lib/vlogger_system/vlogger_control.py -> /home/robot/workspace2/team11_ws/install/vlogger_system/lib/python3.12/site-packages/vlogger_system
+[1.141s] copying /home/robot/workspace2/team11_ws/build/vlogger_system/build/lib/vlogger_system/test_camera.py -> /home/robot/workspace2/team11_ws/install/vlogger_system/lib/python3.12/site-packages/vlogger_system
+[1.141s] copying /home/robot/workspace2/team11_ws/build/vlogger_system/build/lib/vlogger_system/__init__.py -> /home/robot/workspace2/team11_ws/install/vlogger_system/lib/python3.12/site-packages/vlogger_system
+[1.141s] copying /home/robot/workspace2/team11_ws/build/vlogger_system/build/lib/vlogger_system/test_movement.py -> /home/robot/workspace2/team11_ws/install/vlogger_system/lib/python3.12/site-packages/vlogger_system
+[1.141s] byte-compiling /home/robot/workspace2/team11_ws/install/vlogger_system/lib/python3.12/site-packages/vlogger_system/vlogger_control.py to vlogger_control.cpython-312.pyc
+[1.144s] byte-compiling /home/robot/workspace2/team11_ws/install/vlogger_system/lib/python3.12/site-packages/vlogger_system/test_camera.py to test_camera.cpython-312.pyc
+[1.145s] byte-compiling /home/robot/workspace2/team11_ws/install/vlogger_system/lib/python3.12/site-packages/vlogger_system/__init__.py to __init__.cpython-312.pyc
+[1.145s] byte-compiling /home/robot/workspace2/team11_ws/install/vlogger_system/lib/python3.12/site-packages/vlogger_system/test_movement.py to test_movement.cpython-312.pyc
+[1.146s] running install_data
+[1.146s] creating /home/robot/workspace2/team11_ws/install/vlogger_system/share/ament_index
+[1.146s] creating /home/robot/workspace2/team11_ws/install/vlogger_system/share/ament_index/resource_index
+[1.147s] creating /home/robot/workspace2/team11_ws/install/vlogger_system/share/ament_index/resource_index/packages
+[1.147s] copying resource/vlogger_system -> /home/robot/workspace2/team11_ws/install/vlogger_system/share/ament_index/resource_index/packages
+[1.147s] copying package.xml -> /home/robot/workspace2/team11_ws/install/vlogger_system/share/vlogger_system
+[1.147s] copying config.yaml -> /home/robot/workspace2/team11_ws/install/vlogger_system/share/vlogger_system
+[1.147s] running install_egg_info
+[1.170s] Copying ../../build/vlogger_system/vlogger_system.egg-info to /home/robot/workspace2/team11_ws/install/vlogger_system/lib/python3.12/site-packages/vlogger_system-1.0.0-py3.12.egg-info
+[1.170s] running install_scripts
+[1.305s] Installing test_camera script to /home/robot/workspace2/team11_ws/install/vlogger_system/lib/vlogger_system
+[1.306s] Installing test_movement script to /home/robot/workspace2/team11_ws/install/vlogger_system/lib/vlogger_system
+[1.306s] Installing vlogger_control script to /home/robot/workspace2/team11_ws/install/vlogger_system/lib/vlogger_system
+[1.306s] writing list of installed files to '/home/robot/workspace2/team11_ws/build/vlogger_system/install.log'
+[1.328s] Invoked command in '/home/robot/workspace2/team11_ws/src/vlogger_system' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/robot/workspace2/team11_ws/build/vlogger_system/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/robot/workspace2/team11_ws/install/vlogger_system/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/vlogger_system build --build-base /home/robot/workspace2/team11_ws/build/vlogger_system/build install --record /home/robot/workspace2/team11_ws/build/vlogger_system/install.log --single-version-externally-managed install_data

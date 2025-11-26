@@ -1,0 +1,4 @@
+[console_scripts]
+test_camera = vlogger_system.test_camera:main
+test_movement = vlogger_system.test_movement:main
+vlogger_control = vlogger_system.vlogger_control:main

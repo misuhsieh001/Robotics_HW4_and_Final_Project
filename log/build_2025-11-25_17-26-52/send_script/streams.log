@@ -1,0 +1,56 @@
+[0.734s] Invoking command in '/home/robot/workspace2/team11_ws/src/TM5-900/send_script': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/robot/workspace2/team11_ws/build/send_script/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/robot/workspace2/team11_ws/install/send_script/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/send_script build --build-base /home/robot/workspace2/team11_ws/build/send_script/build install --record /home/robot/workspace2/team11_ws/build/send_script/install.log --single-version-externally-managed install_data
+[0.993s] running egg_info
+[0.993s] creating ../../../build/send_script/send_script.egg-info
+[1.014s] writing ../../../build/send_script/send_script.egg-info/PKG-INFO
+[1.014s] writing dependency_links to ../../../build/send_script/send_script.egg-info/dependency_links.txt
+[1.014s] writing entry points to ../../../build/send_script/send_script.egg-info/entry_points.txt
+[1.014s] writing requirements to ../../../build/send_script/send_script.egg-info/requires.txt
+[1.014s] writing top-level names to ../../../build/send_script/send_script.egg-info/top_level.txt
+[1.014s] writing manifest file '../../../build/send_script/send_script.egg-info/SOURCES.txt'
+[1.056s] reading manifest file '../../../build/send_script/send_script.egg-info/SOURCES.txt'
+[1.056s] writing manifest file '../../../build/send_script/send_script.egg-info/SOURCES.txt'
+[1.057s] running build
+[1.057s] running build_py
+[1.057s] creating /home/robot/workspace2/team11_ws/build/send_script/build
+[1.057s] creating /home/robot/workspace2/team11_ws/build/send_script/build/lib
+[1.057s] creating /home/robot/workspace2/team11_ws/build/send_script/build/lib/send_script
+[1.057s] copying send_script/calibration_capture.py -> /home/robot/workspace2/team11_ws/build/send_script/build/lib/send_script
+[1.057s] copying send_script/cube_stacker_logic.py -> /home/robot/workspace2/team11_ws/build/send_script/build/lib/send_script
+[1.057s] copying send_script/__init__.py -> /home/robot/workspace2/team11_ws/build/send_script/build/lib/send_script
+[1.057s] copying send_script/tm5_calibration_capture.py -> /home/robot/workspace2/team11_ws/build/send_script/build/lib/send_script
+[1.057s] copying send_script/calibration_process.py -> /home/robot/workspace2/team11_ws/build/send_script/build/lib/send_script
+[1.057s] copying send_script/image_sub.py -> /home/robot/workspace2/team11_ws/build/send_script/build/lib/send_script
+[1.057s] copying send_script/send_script.py -> /home/robot/workspace2/team11_ws/build/send_script/build/lib/send_script
+[1.058s] running install
+[1.063s] running install_lib
+[1.084s] creating /home/robot/workspace2/team11_ws/install/send_script/lib/python3.12/site-packages/send_script
+[1.084s] copying /home/robot/workspace2/team11_ws/build/send_script/build/lib/send_script/calibration_capture.py -> /home/robot/workspace2/team11_ws/install/send_script/lib/python3.12/site-packages/send_script
+[1.084s] copying /home/robot/workspace2/team11_ws/build/send_script/build/lib/send_script/cube_stacker_logic.py -> /home/robot/workspace2/team11_ws/install/send_script/lib/python3.12/site-packages/send_script
+[1.084s] copying /home/robot/workspace2/team11_ws/build/send_script/build/lib/send_script/__init__.py -> /home/robot/workspace2/team11_ws/install/send_script/lib/python3.12/site-packages/send_script
+[1.084s] copying /home/robot/workspace2/team11_ws/build/send_script/build/lib/send_script/tm5_calibration_capture.py -> /home/robot/workspace2/team11_ws/install/send_script/lib/python3.12/site-packages/send_script
+[1.085s] copying /home/robot/workspace2/team11_ws/build/send_script/build/lib/send_script/calibration_process.py -> /home/robot/workspace2/team11_ws/install/send_script/lib/python3.12/site-packages/send_script
+[1.085s] copying /home/robot/workspace2/team11_ws/build/send_script/build/lib/send_script/image_sub.py -> /home/robot/workspace2/team11_ws/install/send_script/lib/python3.12/site-packages/send_script
+[1.085s] copying /home/robot/workspace2/team11_ws/build/send_script/build/lib/send_script/send_script.py -> /home/robot/workspace2/team11_ws/install/send_script/lib/python3.12/site-packages/send_script
+[1.085s] byte-compiling /home/robot/workspace2/team11_ws/install/send_script/lib/python3.12/site-packages/send_script/calibration_capture.py to calibration_capture.cpython-312.pyc
+[1.086s] byte-compiling /home/robot/workspace2/team11_ws/install/send_script/lib/python3.12/site-packages/send_script/cube_stacker_logic.py to cube_stacker_logic.cpython-312.pyc
+[1.089s] byte-compiling /home/robot/workspace2/team11_ws/install/send_script/lib/python3.12/site-packages/send_script/__init__.py to __init__.cpython-312.pyc
+[1.089s] byte-compiling /home/robot/workspace2/team11_ws/install/send_script/lib/python3.12/site-packages/send_script/tm5_calibration_capture.py to tm5_calibration_capture.cpython-312.pyc
+[1.090s] byte-compiling /home/robot/workspace2/team11_ws/install/send_script/lib/python3.12/site-packages/send_script/calibration_process.py to calibration_process.cpython-312.pyc
+[1.091s] byte-compiling /home/robot/workspace2/team11_ws/install/send_script/lib/python3.12/site-packages/send_script/image_sub.py to image_sub.cpython-312.pyc
+[1.094s] byte-compiling /home/robot/workspace2/team11_ws/install/send_script/lib/python3.12/site-packages/send_script/send_script.py to send_script.cpython-312.pyc
+[1.096s] running install_data
+[1.096s] creating /home/robot/workspace2/team11_ws/install/send_script/share/ament_index
+[1.096s] creating /home/robot/workspace2/team11_ws/install/send_script/share/ament_index/resource_index
+[1.096s] creating /home/robot/workspace2/team11_ws/install/send_script/share/ament_index/resource_index/packages
+[1.096s] copying resource/send_script -> /home/robot/workspace2/team11_ws/install/send_script/share/ament_index/resource_index/packages
+[1.096s] copying package.xml -> /home/robot/workspace2/team11_ws/install/send_script/share/send_script
+[1.096s] running install_egg_info
+[1.118s] Copying ../../../build/send_script/send_script.egg-info to /home/robot/workspace2/team11_ws/install/send_script/lib/python3.12/site-packages/send_script-0.0.0-py3.12.egg-info
+[1.119s] running install_scripts
+[1.248s] Installing calibration_process script to /home/robot/workspace2/team11_ws/install/send_script/lib/send_script
+[1.248s] Installing cube_stacker_logic script to /home/robot/workspace2/team11_ws/install/send_script/lib/send_script
+[1.248s] Installing image_sub script to /home/robot/workspace2/team11_ws/install/send_script/lib/send_script
+[1.248s] Installing send_script script to /home/robot/workspace2/team11_ws/install/send_script/lib/send_script
+[1.248s] Installing tm5_calibration_capture script to /home/robot/workspace2/team11_ws/install/send_script/lib/send_script
+[1.248s] writing list of installed files to '/home/robot/workspace2/team11_ws/build/send_script/install.log'
+[1.267s] Invoked command in '/home/robot/workspace2/team11_ws/src/TM5-900/send_script' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/robot/workspace2/team11_ws/build/send_script/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/robot/workspace2/team11_ws/install/send_script/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../../build/send_script build --build-base /home/robot/workspace2/team11_ws/build/send_script/build install --record /home/robot/workspace2/team11_ws/build/send_script/install.log --single-version-externally-managed install_data
